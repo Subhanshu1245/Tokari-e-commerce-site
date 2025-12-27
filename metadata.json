@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Tokari - Premier Tech & Gadget Marketplace",
+  "description": "A high-performance e-commerce platform specializing in the latest smartphones, electronics, and lifestyle gadgets, featuring an integrated AI shopping assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
